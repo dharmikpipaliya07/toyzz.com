@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Harihara Toy Shop - Branches</title>
+    <link rel="stylesheet" href="toys.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="toyshop.html">Home</a>
+        <a href="index.html">Product List</a>
+        <a href="about.html">About</a>
+        <a href="branches.html">Branches</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <h1>?? Our Branches</h1>
+
+        <table border="1" cellpadding="10" cellspacing="0">
+            <tr>
+                <th>Branch</th>
+                <th>Address</th>
+                <th>Phone</th>
+            </tr>
+            <tr>
+                <td>Amroli</td>
+                <td>Amroli Main Road, Surat</td>
+                <td>+91 98765 11111</td>
+            </tr>
+            <tr>
+                <td>Adajan</td>
+                <td>Adajan Circle, Surat</td>
+                <td>+91 98765 22222</td>
+            </tr>
+            <tr>
+                <td>Vesu</td>
+                <td>Vesu VIP Road, Surat</td>
+                <td>+91 98765 33333</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <h2>?? Inquiry Form</h2>
+	
+<!-- Inquiry Form -->
+<form>
+
+    <label>Name:</label>
+    <input type="text" name="name" placeholder="Enter your name" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" placeholder="Enter your email" required>
+
+    <label>Phone:</label>
+    <input type="tel" name="phone" placeholder="Enter your phone number" required>
+
+    <label>Branch:</label>
+    <select name="branch">
+        <option>Amroli</option>
+        <option>Adajan</option>
+        <option>Vesu</option>
+    </select>
+
+    <label>Your Inquiry:</label>
+    <textarea rows="4" placeholder="Type your inquiry here..." required></textarea>
+
+    <input type="submit" value="Submit Inquiry">
+
+</form>
+
+<hr>
+
+<h2>? Feedback Form</h2>
+
+<!-- Feedback Form -->
+<form>
+
+    <label>Name:</label>
+    <input type="text" placeholder="Enter your name" required>
+
+    <label>Email:</label>
+    <input type="email" placeholder="Enter your email" required>
+
+    <label>Rate Our Shop:</label>
+
+    <input type="radio" name="rating" value="Excellent"> Excellent
+    <input type="radio" name="rating" value="Good"> Good
+    <input type="radio" name="rating" value="Average"> Average
+    <input type="radio" name="rating" value="Poor"> Poor
+
+    <br><br>
+
+    <label>Your Feedback:</label>
+    <textarea rows="4" placeholder="Write your feedback here..." required></textarea>
+
+    <input type="submit" value="Submit Feedback">
+
+</form>
+
+    </div>
+
+</body>
+</html>
